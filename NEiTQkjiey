@@ -1,0 +1,14 @@
+```python
+import random
+
+names = ["Alice", "Bob", "Charlie", "David", "Eve"]
+ages = [25, 30, 35, 40, 45]
+genders = ["Male", "Female"]
+
+for i in range(10):
+    name = random.choice(names)
+    age = random.choice(ages)
+    gender = random.choice(genders)
+
+    print(f"Name: {name}, Age: {age}, Gender: {gender}")
+```
